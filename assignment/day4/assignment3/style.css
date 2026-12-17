@@ -1,0 +1,97 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Home and Message Page */
+
+.container {
+    width: 500px;
+    margin: 120px auto;
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h1 {
+    color: #174a7e;
+}
+
+p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Form Pages */
+
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.form-container h1 {
+    text-align: center;
+}
+
+/* Labels */
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+
+button {
+    background-color: #174a7e;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d3155;
+}
+
+/* Links */
+
+a {
+    color: #174a7e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Home Page Buttons */
+
+.buttons {
+    margin-top: 25px;
+}

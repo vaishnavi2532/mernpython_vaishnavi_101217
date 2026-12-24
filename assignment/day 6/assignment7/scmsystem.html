@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Course Management System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        h2 {
+            color: navy;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: navy;
+            color: white;
+        }
+
+        .course {
+            background-color: #e8f0fe;
+        }
+
+        .active {
+            color: green;
+            font-weight: bold;
+        }
+
+        .inactive {
+            color: red;
+            font-weight: bold;
+        }
+
+        .registration {
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="mainHeading">Sunbeam Course Management System</h1>
+    </header>
+
+    <nav id="navbar">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Modules</a>
+        <a href="#">Faculty</a>
+        <a href="#">Schedules</a>
+    </nav>
+
+    
+    <h2 id="subHeading">Available Courses</h2>
+
+    <table id="courseTable">
+
+        <thead>
+            <tr>
+                <th>Course ID</th>
+                <th>Course Name</th>
+                <th>Duration</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr class="course">
+                <td>C101</td>
+                <td>PG-DAC</td>
+                <td>6 Months</td>
+                <td class="active">Active</td>
+            </tr>
+
+            <tr class="course">
+                <td>C102</td>
+                <td>PG-DBDA</td>
+                <td>6 Months</td>
+                <td class="active">Active</td>
+            </tr>
+
+            <tr class="course">
+                <td>C103</td>
+                <td>PG-DESD</td>
+                <td>6 Months</td>
+                <td class="inactive">Inactive</td>
+            </tr>
+
+            <tr class="course">
+                <td>C104</td>
+                <td>Python Web Development</td>
+                <td>1 Month</td>
+                <td class="active">Active</td>
+            </tr>
+
+            <tr class="course">
+                <td>C105</td>
+                <td>IoT</td>
+                <td>1 Month</td>
+                <td class="inactive">Inactive</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    
+    <a href="#" class="registration">Click here for Course Registration</a>
+
+    
+    <footer id="footer">
+        Copyright © Sunbeam Infotech
+    </footer>
+
+
+    
+    <script>
+
+        
+        let heading = document.getElementById("mainHeading");
+        console.log("Q3: Main Heading:", heading);
+
+
+        let courses = document.getElementsByClassName("course");
+        console.log("Q4: All Course Rows:", courses);
+
+
+        let rows = document.getElementsByTagName("tr");
+        console.log("Q5: All Table Rows:", rows);
+
+
+        
+        let mainHeading = document.querySelector("#mainHeading");
+        console.log("Main Heading:", mainHeading);
+
+        
+        let firstCourse = document.querySelector(".course");
+        console.log("First Course Row:", firstCourse);
+
+        let table = document.querySelector("table");
+        console.log("Course Table:", table);
+
+
+        
+        heading.innerText = "Sunbeam Academic Management System";
+
+        let subHeading = document.getElementById("subHeading");
+
+        subHeading.innerHTML = "<b>Available Courses at Sunbeam Infotech</b>";
+
+    </script>
+
+</body>
+</html>

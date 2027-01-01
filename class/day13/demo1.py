@@ -6,14 +6,12 @@ from database import get_connection
 app = FastAPI()
 
 
-# User Model
 class User(BaseModel):
     name: str
     email: str
     role: str
 
 
-# GET - Retrieve all users
 @app.get("/users")
 def get_users():
     db = get_connection()
@@ -32,7 +30,6 @@ def get_users():
         db.close()
 
 
-# GET - Retrieve user by ID
 @app.get("/users/{id}")
 def get_user(id: int):
     db = get_connection()
@@ -51,7 +48,6 @@ def get_user(id: int):
         db.close()
 
 
-# POST - Add new user
 @app.post("/users")
 def add_users(user: User):
     db = get_connection()
@@ -72,7 +68,6 @@ def add_users(user: User):
         db.close()
 
 
-# PUT - Update user
 @app.put("/users/{id}")
 def update_user(id: int, user: User):
     db = get_connection()
@@ -98,7 +93,6 @@ def update_user(id: int, user: User):
         db.close()
 
 
-# DELETE - Delete user
 @app.delete("/users/{id}")
 def delete_user(id: int):
     db = get_connection()

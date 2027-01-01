@@ -5,7 +5,6 @@ import asyncio
 app = FastAPI()
 
 
-# Synchronous API
 @app.get("/courses/sync")
 def get_courses_sync():
 
@@ -20,7 +19,6 @@ def get_courses_sync():
     }
 
 
-# Asynchronous API
 @app.get("/courses/async")
 async def get_courses_async():
 
